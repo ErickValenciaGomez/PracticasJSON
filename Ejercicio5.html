@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial JSON</title>
+</head>
+
+<body>
+    <h1>Tutorial JSON</h1>
+    <div id="contenedor"></div>
+
+    <script type="text/javascript">
+        let variosObjetos = [
+            {
+                "nombre": "Primer elemento",
+                "posicion": "1°"
+            },
+            {
+                "nombre": "Segundo elemento",
+                "posicion": "2°"
+            },
+            {
+                "nombre": "Tercer elemento",
+                "posicion": "3°"
+            }
+        ];
+
+        document.getElementById("contenedor").innerHTML = variosObjetos[1].nombre;
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial JSON</title>
+</head>
+
+<body>
+    <h1>Tutorial JSON</h1>
+    <div id="contenedor">
+        <table border="1" id="tabla" style="border-collapse: collapse">
+            <tr>
+                <th>Nombre</th>
+                <th>Posición</th>
+            </tr>
+        </table>
+    </div>
+
+
+    <script type="text/javascript">
+        let variosObjetos = [
+            {
+                "nombre": "Primer elemento",
+                "posicion": "1°"
+            },
+            {
+                "nombre": "Segundo elemento",
+                "posicion": "2°"
+            },
+            {
+                "nombre": "Tercer elemento",
+                "posicion": "3°"
+            }
+        ];
+
+        variosObjetos.forEach(objeto => {
+            document.getElementById("tabla").innerHTML += `<tr><td>${objeto.nombre}</td><td>${objeto.posicion}</td></tr>`;
+        });
+    </script>
+</body>
+
+</html>
